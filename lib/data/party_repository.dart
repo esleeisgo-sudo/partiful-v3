@@ -1,11 +1,10 @@
-import 'dart:convert';
+﻿import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import '../model/party.dart';
 import '../model/prep_item.dart';
 
 class PartyRepository {
-  // 웹(Chrome)은 localhost, 안드로이드 에뮬레이터는 10.0.2.2 사용
   final String baseUrl =
       kIsWeb ? 'http://localhost:3000' : 'http://10.0.2.2:3000';
 
@@ -83,7 +82,7 @@ class PartyRepository {
   }
 
   /// 가이드 v2.2 허용 방식: 사전 생성 AI 답변 + 5초 로딩 시뮬레이션
-  Future> generateAiTheme(String keyword) async {
+  Future generateAiTheme(String keyword) async {
     await Future.delayed(const Duration(seconds: 5));
     final lower = keyword.toLowerCase();
     if (lower.contains('크리스마스') || lower.contains('연말')) {

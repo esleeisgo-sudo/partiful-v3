@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+﻿import 'package:flutter/foundation.dart';
 import '../data/party_repository.dart';
 import '../model/party.dart';
 import '../model/prep_item.dart';
@@ -98,7 +98,7 @@ class PartyViewModel extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future> generateAiTheme(String keyword) {
+  Future generateAiTheme(String keyword) {
     return _repo.generateAiTheme(keyword);
   }
 }
