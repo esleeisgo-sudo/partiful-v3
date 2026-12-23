@@ -1,0 +1,79 @@
+{
+  "parties": [
+    {
+      "id": "1",
+      "title": "연말 송도 홈파티",
+      "host": "이은상",
+      "date": "2026-12-26 19:00",
+      "location": "송도 센트럴파크 인근 에어비앤비",
+      "description": "한 해 마무리하며 맛있는 음식 나눠 먹는 연말 홈파티입니다.",
+      "themeColor": "#6366F1",
+      "themeEmoji": "🎄",
+      "dressCode": "레드 또는 화이트 포인트",
+      "totalBudget": 120000,
+      "maxMembers": 8,
+      "goingCount": 4,
+      "userRsvp": "Going"
+    },
+    {
+      "id": "2",
+      "title": "종강 기념 보드게임 & 치맥 번개",
+      "host": "민수",
+      "date": "2026-12-28 18:30",
+      "location": "신촌역 3번 출구 보드게임 카페",
+      "description": "기말 끝난 기념으로 가볍게 모여서 보드게임 한 판 해요!",
+      "themeColor": "#F59E0B",
+      "themeEmoji": "🎲",
+      "dressCode": "편한 복장",
+      "totalBudget": 60000,
+      "maxMembers": 6,
+      "goingCount": 3,
+      "userRsvp": "Maybe"
+    },
+    {
+      "id": "3",
+      "title": "새해 카운트다운 루프톱 모임",
+      "host": "지현",
+      "date": "2026-12-31 21:00",
+      "location": "성수동 루프톱 라운지",
+      "description": "2027년 새해를 함께 맞이하는 카운트다운 파티입니다.",
+      "themeColor": "#EC4899",
+      "themeEmoji": "🥂",
+      "dressCode": "세미 포멀",
+      "totalBudget": 180000,
+      "maxMembers": 10,
+      "goingCount": 6,
+      "userRsvp": "Can't Go"
+    }
+  ],
+  "items": [
+    {
+      "id": "101",
+      "partyId": "1",
+      "name": "레드 와인 2병",
+      "assignee": "이은상",
+      "isChecked": true
+    },
+    {
+      "id": "102",
+      "partyId": "1",
+      "name": "딸기 케이크",
+      "assignee": "수진",
+      "isChecked": true
+    },
+    {
+      "id": "103",
+      "partyId": "1",
+      "name": "일회용 접시 및 컵",
+      "assignee": "미정",
+      "isChecked": false
+    },
+    {
+      "id": "104",
+      "partyId": "2",
+      "name": "스낵류 & 음료",
+      "assignee": "민수",
+      "isChecked": false
+    }
+  ]
+}
